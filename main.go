@@ -36,7 +36,7 @@ var (
 	ErrUnrecognizedUnit   = errors.New("unrecognized time unit")
 )
 
-const VERSION = "0.0.14"
+const VERSION = "1.0.0"
 
 //go:embed templates/*
 var templates embed.FS
